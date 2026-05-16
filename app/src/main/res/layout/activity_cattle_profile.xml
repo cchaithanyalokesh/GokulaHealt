@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1A1A1A">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cattle Profile"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#4CAF50"
+            android:gravity="center"
+            android:paddingTop="16dp"
+            android:paddingBottom="24dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cattle Name"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:paddingBottom="6dp"/>
+
+        <EditText
+            android:id="@+id/etCattleName"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Enter cattle name"
+            android:textColor="#FFFFFF"
+            android:inputType="text"
+            android:background="@drawable/input_bg"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Breed"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:paddingBottom="6dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerBreed"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@drawable/input_bg"
+            android:padding="8dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Age (years)"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:paddingBottom="6dp"/>
+
+        <EditText
+            android:id="@+id/etAge"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Enter age"
+            android:textColor="#FFFFFF"
+            android:inputType="number"
+            android:background="@drawable/input_bg"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ear Tag ID"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:paddingBottom="6dp"/>
+
+        <EditText
+            android:id="@+id/etTagId"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Enter ear tag ID"
+            android:textColor="#FFFFFF"
+            android:inputType="text"
+            android:background="@drawable/input_bg"
+            android:padding="12dp"
+            android:layout_marginBottom="24dp"/>
+
+        <Button
+            android:id="@+id/btnSaveCattle"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Save Cattle Profile"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#4CAF50"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Saved Profiles:"
+            android:textSize="16sp"
+            android:textColor="#4CAF50"
+            android:textStyle="bold"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp"/>
+
+        <LinearLayout
+            android:id="@+id/savedProfilesContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+    </LinearLayout>
+</ScrollView>

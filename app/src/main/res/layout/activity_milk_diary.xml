@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1A1A1A">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Milk Diary"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#2196F3"
+            android:gravity="center"
+            android:paddingTop="16dp"
+            android:paddingBottom="24dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cattle Name"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:paddingBottom="6dp"/>
+
+        <EditText
+            android:id="@+id/etMilkCattleName"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Enter cattle name"
+            android:textColor="#FFFFFF"
+            android:inputType="text"
+            android:background="@drawable/input_bg"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Date"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:paddingBottom="6dp"/>
+
+        <EditText
+            android:id="@+id/etDate"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="DD/MM/YYYY"
+            android:textColor="#FFFFFF"
+            android:inputType="text"
+            android:background="@drawable/input_bg"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Morning Milk (litres)"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:paddingBottom="6dp"/>
+
+        <EditText
+            android:id="@+id/etMorningMilk"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Enter morning yield"
+            android:textColor="#FFFFFF"
+            android:inputType="numberDecimal"
+            android:background="@drawable/input_bg"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Evening Milk (litres)"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:paddingBottom="6dp"/>
+
+        <EditText
+            android:id="@+id/etEveningMilk"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Enter evening yield"
+            android:textColor="#FFFFFF"
+            android:inputType="numberDecimal"
+            android:background="@drawable/input_bg"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/tvTotalMilk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total: 0.0 litres"
+            android:textSize="18sp"
+            android:textColor="#2196F3"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnSaveMilk"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Save Milk Record"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2196F3"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Saved Records:"
+            android:textSize="16sp"
+            android:textColor="#2196F3"
+            android:textStyle="bold"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp"/>
+
+        <LinearLayout
+            android:id="@+id/savedMilkContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+    </LinearLayout>
+</ScrollView>
